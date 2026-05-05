@@ -1,4 +1,4 @@
-import type { SilentLinkEvent } from "@/lib/event-store";
+import type { SilentLinkEvent } from "./event-store";
 
 export type ClientMessage =
   | {

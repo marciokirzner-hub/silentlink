@@ -2,9 +2,9 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import QRCode from "qrcode";
-import { safeJson } from "@/lib/utils";
-import type { SilentLinkEvent } from "@/lib/event-store";
-import type { ServerMessage } from "@/lib/protocol";
+import { safeJson } from "../lib/utils";
+import type { SilentLinkEvent } from "../lib/event-store";
+import type { ServerMessage } from "../lib/protocol";
 
 type EventResponse = {
   event: SilentLinkEvent;

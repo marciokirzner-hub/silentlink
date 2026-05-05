@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createEvent } from "@/lib/event-store";
+import { createEvent } from "../../../lib/event-store";
 
 export async function POST(request: Request) {
   const body = (await request.json()) as {

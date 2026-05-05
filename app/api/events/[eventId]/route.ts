@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getEvent } from "@/lib/event-store";
+import { getEvent } from "../../../../lib/event-store";
 
 export async function GET(
   _request: Request,

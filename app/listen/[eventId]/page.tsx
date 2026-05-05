@@ -1,4 +1,4 @@
-import { ListenerClient } from "@/components/listener-client";
+import { ListenerClient } from "../../../components/listener-client";
 
 export default async function ListenPage({
   params,

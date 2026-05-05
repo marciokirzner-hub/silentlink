@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { safeJson } from "@/lib/utils";
-import type { SilentLinkEvent } from "@/lib/event-store";
-import type { ServerMessage } from "@/lib/protocol";
+import { safeJson } from "../lib/utils";
+import type { SilentLinkEvent } from "../lib/event-store";
+import type { ServerMessage } from "../lib/protocol";
 
 type EventResponse = {
   event: SilentLinkEvent;
