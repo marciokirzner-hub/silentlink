@@ -10,6 +10,10 @@ SilentLink is a web-based silent party prototype where an organizer streams live
 - Native WebRTC for audio transport
 - Native WebSocket signaling via a custom Node server
 
+## Supported Node version
+
+- Node.js 20 or newer
+
 ## What this MVP includes
 
 - `/organizer`
